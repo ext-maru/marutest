@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "coaris-accounting": {
+      "type": "http",
+      "url": "https://coaris-ai-accounting-mvp-3l2l.vercel.app/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${COARIS_MCP_TOKEN}"
+      }
+    }
+  }
+}
